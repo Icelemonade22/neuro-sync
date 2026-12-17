@@ -19,21 +19,24 @@ The platform combines mobile application development, cloud-based backend servic
 - **Notifications:** Supports application notifications.
 - **User and Admin Tools:** Includes reporting and moderation functionality.
 
-## Application Screenshots
+## 📱 Application Screenshots
 
-### Home Dashboard
-![Home Dashboard](screenshots/Home%20Dashboard%20-%20NeuroSync.png)
+Explore the main interfaces of NeuroSync, showcasing AI-powered study assistance, quiz generation, study notes and learning progress tracking.
 
-### AI Study Assistant
-![AI Study Assistant](screenshots/AI%20Study%20Assistant%20-%20NeuroSync.png)
+| **Home Dashboard** | **AI Study Assistant** |
+|:---:|:---:|
+| Access study tools and navigate your learning workspace. | Get AI-assisted support for studying and understanding learning materials. |
+| ![Home Dashboard](screenshots/Home%20Dashboard%20-%20NeuroSync.png) | ![AI Study Assistant](screenshots/AI%20Study%20Assistant%20-%20NeuroSync.png) |
 
-### AI-Generated Quiz
-![AI-Generated Quiz](screenshots/AI-Generated%20Quiz%20-%20NeuroSync.png)
+| **AI-Generated Quiz** | **Study Notes List** |
+|:---:|:---:|
+| Generate quizzes to practise and test your knowledge. | Organise and access your saved study notes. |
+| ![AI-Generated Quiz](screenshots/AI-Generated%20Quiz%20-%20NeuroSync.png) | ![Study Notes List](screenshots/Study%20Notes%20List%20-%20NeuroSync.png) |
 
-### Study Notes
-![Study Notes List](screenshots/Study%20Notes%20List%20-%20NeuroSync.png)
+### 📊 Progress Tracking
 
-### Progress Tracking
+Monitor learning activity and track academic progress.
+
 ![Progress Tracking](screenshots/Progress%20Tracking%20-%20NeuroSync.png)
 
 ## Tech Stack
