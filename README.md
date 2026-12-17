@@ -57,15 +57,15 @@ Monitor learning activity and track academic progress.
 
 ## Backend and AI Integration
 
-NeuroSync uses Firebase Cloud Functions to handle server-side AI functionality.
+NeuroSync uses Firebase Cloud Functions (2nd Gen) to handle server-side AI functionality.
 
 ### AI Study Assistant — `askStudyAssistantHttp`
 
-- Implemented using Firebase Cloud Functions v2 HTTP triggers.
-- Integrates Google Gemini 2.5 Flash through the Google GenAI SDK.
-- Receives student questions and study-related information.
+- Implemented as an HTTP-triggered Firebase Cloud Function.
+- Integrates Google Gemini 2.5 Flash using the Google GenAI SDK.
+- Receives student questions and relevant study-related information.
 - Generates personalised study guidance using student profiles, analytics and progress data.
-- Uses Firebase Secrets to manage the Gemini API key.
+- Securely accesses the Gemini API key through Firebase Secrets.
 
 ### AI Quiz Generator — `generateQuizHttp`
 
