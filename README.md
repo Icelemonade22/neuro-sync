@@ -71,34 +71,34 @@ NeuroSync uses Firebase Cloud Functions (2nd Gen) to handle server-side AI funct
 
 - Generates revision quizzes from students' study notes.
 - Supports Easy, Medium and Hard difficulty levels.
-- Prompts Gemini to generate five multiple-choice questions, each with four options.
+- Uses Gemini to generate five multiple-choice questions, each containing four answer options.
 - Returns structured quiz data in JSON format.
 - Includes request validation and error handling.
 
 ### Cloud Deployment
 
-- Deployed Firebase Cloud Functions using the second-generation runtime.
-- Uses HTTP request triggers.
-- Configured in the `us-central1` region.
+- Uses Firebase Cloud Functions (2nd Gen).
+- Configured to run in the `us-central1` region.
+- Uses HTTP-triggered functions for server-side AI requests.
 
 ## Firebase Integration
 
-NeuroSync uses Firebase services for its application backend:
+NeuroSync uses Firebase services as its application backend:
 
-- Firebase Authentication for user accounts.
-- Cloud Firestore for application data.
-- Firebase Storage for uploaded learning resources.
-- Firebase Cloud Functions for server-side operations and AI integration.
+- **Firebase Authentication** — Manages user authentication and accounts.
+- **Cloud Firestore** — Stores application data.
+- **Firebase Storage** — Stores uploaded learning resources.
+- **Firebase Cloud Functions** — Handles server-side operations and AI integration.
 
 ## Project Structure
 
-- `app/` – Application screens and routing.
-- `components/` – Reusable UI components.
-- `src/` – Application source code.
-- `functions/` – Firebase Cloud Functions.
-- `assets/` – Images and static resources.
-- `config/` – Application configuration.
-- `firestore.rules` – Firestore security rules.
+- `app/` — Application screens and routing.
+- `components/` — Reusable UI components.
+- `src/` — Application source code.
+- `functions/` — Firebase Cloud Functions.
+- `assets/` — Images and static resources.
+- `config/` — Application configuration.
+- `firestore.rules` — Firestore security rules.
 
 ## Getting Started
 
@@ -106,6 +106,7 @@ NeuroSync uses Firebase services for its application backend:
 
 - Node.js
 - npm
+- Firebase CLI
 - Expo development environment
 - A Firebase project
 
@@ -117,7 +118,7 @@ NeuroSync uses Firebase services for its application backend:
    git clone https://github.com/Icelemonade22/neuro-sync.git
    ```
 
-2. Navigate into the project:
+2. Navigate into the project directory:
 
    ```bash
    cd neuro-sync
@@ -129,9 +130,11 @@ NeuroSync uses Firebase services for its application backend:
    npm install
    ```
 
-4. Configure your Firebase project settings and required Gemini API secret before using the backend AI features.
+4. Configure your Firebase project settings.
 
-5. Start the Expo development server:
+5. Configure the required Gemini API secret for Firebase Cloud Functions.
+
+6. Start the Expo development server:
 
    ```bash
    npx expo start
