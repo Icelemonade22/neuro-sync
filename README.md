@@ -43,17 +43,17 @@ Monitor learning activity and track academic progress.
 
 | Category | Technologies |
 |---|---|
-| Programming Language | TypeScript, JavaScript |
+| Programming Languages | TypeScript, JavaScript |
 | Mobile Development | React Native, Expo SDK 54 |
 | Navigation | Expo Router |
 | Authentication | Firebase Authentication |
 | Database | Cloud Firestore |
 | File Storage | Firebase Storage |
-| Backend | Firebase Cloud Functions v2 |
-| AI Integration | Google Gemini 2.5 Flash |
-| AI SDK | Google GenAI SDK |
-| Secret Management | Firebase Secrets |
-| Local Storage | AsyncStorage |
+| Backend Services | Firebase Cloud Functions (2nd Gen) |
+| AI Model | Google Gemini 2.5 Flash |
+| AI Integration | Google GenAI SDK |
+| Secret Management | Firebase Secret Manager |
+| Local Data Persistence | AsyncStorage |
 
 ## Backend and AI Integration
 
