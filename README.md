@@ -19,6 +19,23 @@ The platform combines mobile application development, cloud-based backend servic
 - **Notifications:** Supports application notifications.
 - **User and Admin Tools:** Includes reporting and moderation functionality.
 
+## Application Screenshots
+
+### Home Dashboard
+![Home Dashboard](screenshots/Home%20Dashboard%20-%20NeuroSync.png)
+
+### AI Study Assistant
+![AI Study Assistant](screenshots/AI%20Study%20Assistant%20-%20NeuroSync.png)
+
+### AI-Generated Quiz
+![AI-Generated Quiz](screenshots/AI-Generated%20Quiz%20-%20NeuroSync.png)
+
+### Study Notes
+![Study Notes List](screenshots/Study%20Notes%20List%20-%20NeuroSync.png)
+
+### Progress Tracking
+![Progress Tracking](screenshots/Progress%20Tracking%20-%20NeuroSync.png)
+
 ## Tech Stack
 
 | Category | Technologies |
