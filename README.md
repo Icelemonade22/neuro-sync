@@ -1,50 +1,125 @@
-# Welcome to your Expo app 👋
+# NeuroSync 🧠
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+**An AI-assisted virtual study platform built with React Native, Expo and Firebase.**
 
-## Get started
+NeuroSync is a mobile learning application designed to help students organise their studies, collaborate with study partners, access learning resources and monitor their academic progress.
 
-1. Install dependencies
+The platform combines mobile application development, cloud-based backend services and generative AI to support a more interactive learning experience.
+
+## Features
+
+- **AI Study Assistant:** Provides personalised study guidance and academic explanations using Google Gemini.
+- **AI Quiz Generator:** Generates multiple-choice revision quizzes from study notes with different difficulty levels.
+- **Study Buddy Matching:** Helps students connect with other learners.
+- **Shared Study Sessions:** Supports collaborative learning.
+- **Progress Tracking:** Tracks study goals, sessions and learning progress.
+- **Leaderboard and Rewards:** Encourages learning engagement through gamification.
+- **Notes Management:** Supports organising and accessing study materials.
+- **File Storage:** Stores learning resources such as PDF documents.
+- **Notifications:** Supports application notifications.
+- **User and Admin Tools:** Includes reporting and moderation functionality.
+
+## Tech Stack
+
+| Category | Technologies |
+|---|---|
+| Programming Language | TypeScript, JavaScript |
+| Mobile Development | React Native, Expo SDK 54 |
+| Navigation | Expo Router |
+| Authentication | Firebase Authentication |
+| Database | Cloud Firestore |
+| File Storage | Firebase Storage |
+| Backend | Firebase Cloud Functions v2 |
+| AI Integration | Google Gemini 2.5 Flash |
+| AI SDK | Google GenAI SDK |
+| Secret Management | Firebase Secrets |
+| Local Storage | AsyncStorage |
+
+## Backend and AI Integration
+
+NeuroSync uses Firebase Cloud Functions to handle server-side AI functionality.
+
+### AI Study Assistant — `askStudyAssistantHttp`
+
+- Implemented using Firebase Cloud Functions v2 HTTP triggers.
+- Integrates Google Gemini 2.5 Flash through the Google GenAI SDK.
+- Receives student questions and study-related information.
+- Generates personalised study guidance using student profiles, analytics and progress data.
+- Uses Firebase Secrets to manage the Gemini API key.
+
+### AI Quiz Generator — `generateQuizHttp`
+
+- Generates revision quizzes from students' study notes.
+- Supports Easy, Medium and Hard difficulty levels.
+- Prompts Gemini to generate five multiple-choice questions, each with four options.
+- Returns structured quiz data in JSON format.
+- Includes request validation and error handling.
+
+### Cloud Deployment
+
+- Deployed Firebase Cloud Functions using the second-generation runtime.
+- Uses HTTP request triggers.
+- Configured in the `us-central1` region.
+
+## Firebase Integration
+
+NeuroSync uses Firebase services for its application backend:
+
+- Firebase Authentication for user accounts.
+- Cloud Firestore for application data.
+- Firebase Storage for uploaded learning resources.
+- Firebase Cloud Functions for server-side operations and AI integration.
+
+## Project Structure
+
+- `app/` – Application screens and routing.
+- `components/` – Reusable UI components.
+- `src/` – Application source code.
+- `functions/` – Firebase Cloud Functions.
+- `assets/` – Images and static resources.
+- `config/` – Application configuration.
+- `firestore.rules` – Firestore security rules.
+
+## Getting Started
+
+### Prerequisites
+
+- Node.js
+- npm
+- Expo development environment
+- A Firebase project
+
+### Installation
+
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/Icelemonade22/neuro-sync.git
+   ```
+
+2. Navigate into the project:
+
+   ```bash
+   cd neuro-sync
+   ```
+
+3. Install application dependencies:
 
    ```bash
    npm install
    ```
 
-2. Start the app
+4. Configure your Firebase project settings and required Gemini API secret before using the backend AI features.
+
+5. Start the Expo development server:
 
    ```bash
    npx expo start
    ```
 
-In the output, you'll find options to open the app in a
+## Developer
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+**Sulaiman Azman**
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
-
-```bash
-npm run reset-project
-```
-
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
-
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+- GitHub: [Icelemonade22](https://github.com/Icelemonade22)
+- LinkedIn: [Sulaiman Azman](https://www.linkedin.com/in/sulaiman-azman-8a1282293/)
